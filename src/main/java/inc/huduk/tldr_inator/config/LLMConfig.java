@@ -60,6 +60,6 @@ public class LLMConfig {
 
     @Bean
     Assistant assistant() {
-        return AiServices.create(Assistant.class, azure());
+        return AiServices.create(Assistant.class, ollama());
     }
 }
